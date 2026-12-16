@@ -8,7 +8,7 @@ I build web applications, backend APIs, and Web3 solutions with a focus on seaml
 
 ### 🛠️ Tech Stack & Tools
 
-* **Languages:** PHP, JavaScript, TypeScript, Solidity, HTML/CSS
+* **Languages:** PHP, JavaScript, TypeScript, Solidity, rust
 * **Frameworks & Backend:** Laravel, Node.js, Express, React
 * **Web3 & Blockchain:** Celo, Ethers.js, Viem, Hardhat, Socket.io
 * **Databases & Tools:** MySQL, Redis, Git, REST APIs
