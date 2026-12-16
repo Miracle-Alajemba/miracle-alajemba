@@ -27,7 +27,6 @@ A mobile-first Web3 word puzzle game on Celo featuring real-time multiplayer wag
 ### 📬 Connect With Me
 
 * **Twitter / X:** [https://x.com/miraclealajemba](https://x.com/miraclealajemba)
-* **GitHub:** [https://github.com/Miracle-Alajemba](https://github.com/Miracle-Alajemba)
 * **Portfolio:** Coming Soon
 
 ---
